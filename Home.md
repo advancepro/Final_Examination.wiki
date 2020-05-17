@@ -1,0 +1,9 @@
+![](C:\Users\User\Desktop\Back-end\diagram)
+
+WHAT IS SPRING BOOT ?
+Spring Boot helps people to create their applications which are runnable, and based on the Spring Framework.
+Used language is java. In adition to that easy to make repositories, requests etc with Spring Data JPA.
+
+
+
+
